@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danzel Denzø | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+  <canvas id="backgroundCanvas"></canvas>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a href="#home" class="logo">Danzel Denzø<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+          <span class="theme-toggle-track">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="profile-frame">
+          <img src="assets/new_profile.png" alt="Profile photo" />
+        </div>
+
+        <p class="tagline">Mathematics &middot; Computer Science &middot; Web Development</p>
+
+        <h1>Danzel <span>Denzø</span></h1>
+        <h3>&middot;Mathematician | Developer | Researcher &middot;</h3>
+
+        <p class="hero-text">
+          I build clean, logical, and interactive digital experiences using code,
+          mathematics, algorithms, and a love for solving real problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>02+</strong><span>Projects</span></div>
+          <div><strong>07+</strong><span>Technologies</span></div>
+          <div><strong>0.6+</strong><span>Years Tutoring</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about reveal" id="about">
+      <div class="about-bg-number" aria-hidden="true">01</div>
+
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-left">
+            <p class="section-eyebrow">About Me</p>
+
+            <h3 class="section-heading about-heading">
+              I don't pick<br />
+              a side. I build<br />
+              <em>both</em>.
+            </h3>
+
+            <div class="about-body">
+              <p>I'm Danzel Denzø, a financial mathematician and software developer based in Pretoria. Most people in my field write proofs or write code. I do both, and I think that's exactly where the most interesting problems live.</p>
+              <p>My Honours research at Sefako Makgatho University tackles American option pricing using the Cox-Ross-Rubinstein Binomial Tree under the Black-Scholes-Merton framework, modelling early-exercise boundaries, pricing under risk-neutral measure, and analysing convergence.</p>
+              <p>I also tutor first and second-year Applied Mathematics students at SMU. Teaching forces clarity. You can't hide behind vague intuition when a student asks you to explain Ito's Lemma from scratch. That standard of clarity carries into everything I build.</p>
+              <p>I'm looking for roles where mathematics isn't decoration, where it drives decisions, models reality, and ships as software.</p>
+            </div>
+
+            <blockquote class="about-quote">
+              <span class="about-quote-mark">"</span>
+              The most powerful person in the room understands both the model and the machine.
+            </blockquote>
+          </div>
+
+          <div class="about-right">
+            <div class="about-cards">
+              <div class="info-card" style="--delay: 0s">
+                <div class="info-card-icon">∂</div>
+                <div class="info-card-body">
+                  <span class="info-card-label">Research Focus</span>
+                  <span class="info-card-value">American Option Pricing - CRR - BSM</span>
+                </div>
+              </div>
+
+              <div class="info-card" style="--delay: 0.08s">
+                <div class="info-card-icon">SMU</div>
+                <div class="info-card-body">
+                  <span class="info-card-label">Institution</span>
+                  <span class="info-card-value">Sefako Makgatho University</span>
+                </div>
+              </div>
+
+              <div class="info-card" style="--delay: 0.16s">
+                <div class="info-card-icon">DEV</div>
+                <div class="info-card-body">
+                  <span class="info-card-label">Current Role</span>
+                  <span class="info-card-value">Applied Math Tutor + Developer</span>
+                </div>
+              </div>
+
+              <div class="info-card" style="--delay: 0.24s">
+                <div class="info-card-icon">SA</div>
+                <div class="info-card-body">
+                  <span class="info-card-label">Base</span>
+                  <span class="info-card-value">Pretoria, South Africa - Remote open</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-strengths">
+              <p class="about-strengths-label">What Sets Me Apart</p>
+              <ul class="strengths-list">
+                <li><span>-&gt;</span> I model before I build, every project starts with the mathematics behind it.</li>
+                <li><span>-&gt;</span> I can read a stochastic differential equation and a stack trace it.</li>
+                <li><span>-&gt;</span> I explain complex ideas simply. Tutoring made sure of that.</li>
+                <li><span>-&gt;</span> I'm not afraid of a blank page, research, code, or LaTeX.</li>
+              </ul>
+            </div>
+
+            <div class="about-counter-row">
+              <div class="counter" style="--delay: 0.1s">
+                <div><span class="counter-number" data-target="02">0</span><span class="counter-plus">+</span></div>
+                <span class="counter-label">Live Projects</span>
+              </div>
+
+              <div class="counter" style="--delay: 0.2s">
+                <div><span class="counter-number" data-target="07">0</span><span class="counter-plus">+</span></div>
+                <span class="counter-label">Technologies</span>
+              </div>
+
+              <div class="counter" style="--delay: 0.3s">
+                <div><span class="counter-number" data-target="0.6">0</span><span class="counter-plus">+</span></div>
+                <span class="counter-label">Yrs Tutoring</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills reveal" id="skills">
+      <div class="skills-bg-accent" aria-hidden="true"></div>
+
+      <div class="container">
+        <p class="section-eyebrow">Capabilities</p>
+        <h2 class="section-heading">What I Bring<span>.</span></h2>
+
+        <div class="skills-layout">
+          <div class="skills-orbital-wrap" id="orbitalWrap">
+            <canvas class="skills-canvas" id="skillsCanvas"></canvas>
+            <div class="orbital-center"><span>ø</span></div>
+          </div>
+
+          <div class="skills-groups">
+            <div class="skill-pill-group" style="--delay: 0s">
+              <h3 class="skill-pill-group-title">Mathematics</h3>
+              <div class="skill-pills">
+                <span class="pill">Stochastic Calculus</span>
+                <span class="pill">Black-Scholes-Merton</span>
+                <span class="pill">PDE Methods</span>
+                <span class="pill">Binomial Trees</span>
+                <span class="pill">Dimensional Analysis</span>
+              </div>
+            </div>
+
+            <div class="skill-pill-group" style="--delay: 0.1s">
+              <h3 class="skill-pill-group-title">Development</h3>
+              <div class="skill-pills">
+                <span class="pill">Python</span>
+                <span class="pill">React / React Native</span>
+                <span class="pill">Flask - FastAPI</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">Java - C++</span>
+                <span class="pill">SQL - Git</span>
+              </div>
+            </div>
+
+            <div class="skill-pill-group" style="--delay: 0.2s">
+              <h3 class="skill-pill-group-title">Data & Finance</h3>
+              <div class="skill-pills">
+                <span class="pill">Poisson Modelling</span>
+                <span class="pill">Financial Math</span>
+                <span class="pill">Data Analysis</span>
+                <span class="pill">LaTeX</span>
+                <span class="pill">REST APIs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projects">
+      <div class="container">
+        <p class="section-eyebrow">Selected Work</p>
+        <h2 class="section-heading">Built with math.<br />Shipped as software<span>.</span></h2>
+        <p class="projects-intro">
+          Every project here started with a problem I cared about enough to model properly.
+          Real mathematics, real code, and practical software.
+        </p>
+      </div>
+
+      <div class="projects-track-wrap" id="projectsTrack">
+        <div class="projects-track" id="projectsDrag">
+          <article class="proj-card proj-card-hero" style="--delay: 0s">
+            <div class="proj-card-num">001</div>
+            <div class="proj-card-tag">Research - Honours Dissertation</div>
+            <h3 class="proj-card-title">American Option Pricing via Binomial Trees</h3>
+            <p class="proj-card-body">
+              I implement the Cox-Ross-Rubinstein Binomial Tree model to price American
+              options under the Black-Scholes-Merton framework, handling early-exercise
+              boundaries, risk-neutral valuation, backward induction, and convergence analysis.
+            </p>
+            <div class="proj-card-tech">
+              <span>LaTeX</span><span>BSM</span><span>CRR Model</span><span>Stochastic Calculus</span><span>Risk-Neutral Pricing</span>
+            </div>
+            <div class="proj-card-footer">
+              <span class="proj-card-year">2025 - Sefako Makgatho University</span>
+            </div>
+            <div class="proj-card-glow"></div>
+          </article>
+
+          <article class="proj-card" style="--delay: 0.06s">
+            <div class="proj-card-num">002</div>
+            <div class="proj-card-tag">Probability Simulator</div>
+            <h3 class="proj-card-title">Aviator Strategy Simulator</h3>
+            <p class="proj-card-body">
+              A Monte Carlo engine that tests whether betting strategies hold up under probability.
+              It simulates thousands of outcomes, computes expected value, and exposes risk visually.
+            </p>
+            <div class="proj-card-tech">
+              <span>JavaScript</span><span>Monte Carlo</span><span>Exponential Dist.</span><span>EV Analysis</span>
+            </div>
+            <div class="proj-card-footer">
+              <a href="https://github.com/hlamusa" class="proj-link" target="_blank">View on GitHub &rarr;</a>
+            </div>
+            <div class="proj-card-glow"></div>
+          </article>
+
+          <article class="proj-card" style="--delay: 0.12s">
+            <div class="proj-card-num">003</div>
+            <div class="proj-card-tag">Sports Analytics - ML</div>
+            <h3 class="proj-card-title">Soccer Match Predictor</h3>
+            <p class="proj-card-body">
+              A Dixon-Coles Poisson model that estimates team attack and defence strength,
+              then generates scoreline probability distributions using Monte Carlo sampling.
+            </p>
+            <div class="proj-card-tech">
+              <span>Python</span><span>Dixon-Coles</span><span>Poisson Model</span><span>Flask</span><span>REST API</span>
+            </div>
+            <div class="proj-card-footer">
+              <a href="https://github.com/hlamusa" class="proj-link" target="_blank">View on GitHub &rarr;</a>
+            </div>
+            <div class="proj-card-glow"></div>
+          </article>
+
+          <article class="proj-card" style="--delay: 0.18s">
+            <div class="proj-card-num">004</div>
+            <div class="proj-card-tag">Personal Finance - Python</div>
+            <h3 class="proj-card-title">Personal Budget Tracker</h3>
+            <p class="proj-card-body">
+              A Python desktop budget tracker that logs income and expenses, tracks spending
+              trends, and generates clean local summary reports.
+            </p>
+            <div class="proj-card-tech">
+              <span>Python</span><span>Data Analysis</span><span>CSV / SQLite</span><span>Matplotlib</span>
+            </div>
+            <div class="proj-card-footer">
+              <a href="https://github.com/hlamusa" class="proj-link" target="_blank">View on GitHub &rarr;</a>
+            </div>
+            <div class="proj-card-glow"></div>
+          </article>
+        </div>
+
+        <div class="projects-drag-hint" id="dragHint">drag to explore &rarr;</div>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <div class="container">
+        <p class="section-eyebrow">Contact</p>
+        <h2 class="section-heading">Let's Build Something<span>.</span></h2>
+
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/mbdennvl" method="POST">
+          <div class="form-row">
+            <input type="text" name="name" id="name" placeholder="Your Name" required />
+            <input type="email" name="email" id="email" placeholder="Your Email" required />
+          </div>
+          <input type="text" name="subject" id="subject" placeholder="Subject" required />
+          <textarea name="message" id="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!--<footer>
+    <p>&copy; 2026 Danzel Denzo. All rights reserved.</p>
+  </footer>-->
+
+  <script src="script.js"></script>
+</body>
+</html>
